@@ -1,31 +1,26 @@
 # Learn Rust with Rahul
 
-Hi, I'm Rahul. I've been working with Rust for 1.5+ years. I'm revisiting the language and sharing what I learn with people who are starting Rust.
+Hi, I'm Rahul. I've been working with Rust for 1.5+ years. I'm revisiting the fundamentals and sharing what I learn with developers who are just getting started.
 
-We'll work through one idea at a time, with simple explanations, small examples, and exercises. Everything here is free to follow.
+I'll keep the explanations simple and focus on why the code works, not just what to type. We'll start with the ideas behind Rust, then move into working examples and small exercises. Everything here is free.
 
-## Start here
+## Where to begin
 
-Open [Getting started with Rust](START_HERE.md) to install the tools, run a small program, and change it yourself.
+Start with [Day 0: Why Rust?](days/day-000-why-rust/README.md). It explains the problem Rust was built to address, why some teams use it, and what it won't fix for you. You don't need to know any Rust syntax yet.
 
-You do not need any Rust experience. A little programming knowledge will help. If something is unfamiliar, you can ask a question.
-
-## How to follow along
-
-Read the explanation, run the example, and try the exercise. Use the hint or solution when you need it, then try explaining the result in your own words.
-
-You can go at your own pace. The lessons will stay here so you can return to them later.
+Before the first coding lesson, use [Getting started with Rust](START_HERE.md) to install Rust and run your first program.
 
 ## Lessons
 
-| Step | Guide | What you will do |
+| Step | Lesson | What it covers |
 | --- | --- | --- |
-| Start | [Getting started with Rust](START_HERE.md) | Run a program, change its message, and run it again |
+| Day 0 | [Why Rust?](days/day-000-why-rust/README.md) | Memory safety, ownership at a high level, and real reasons to use Rust |
+| Setup | [Getting started with Rust](START_HERE.md) | Install Rust and check that you can run a program |
 
-The first concept lesson is coming next. It will appear in this list when it is ready.
+Day 1 is coming next. From Day 1 onward, lessons will include runnable code and practical exercises. I'll add each lesson here when it's ready, so you can follow at your own pace.
 
 ## Questions and contributions
 
-Ask questions in [Discussions](https://github.com/rahulchauhan15/rust-revisited/discussions). Use **Q&A** for help and **Show and tell** to share something you tried.
+You can ask questions in [GitHub Discussions](https://github.com/rahulchauhan15/rust-revisited/discussions). Use **Q&A** for help and **Show and tell** when you want to share something you built.
 
-Corrections and different explanations are welcome. See [how to contribute](CONTRIBUTING.md).
+Corrections and different explanations are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).

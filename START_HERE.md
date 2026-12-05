@@ -57,7 +57,7 @@ Can you name the file you changed and the command you used? That is enough for t
 
 ## 4. Get the lesson code
 
-You can read the lessons on GitHub. When coding lessons are published, use **Code → Download ZIP** on the repository's main page and extract the files, or clone the repository if you already use Git. GitHub's [download guide](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) shows the ZIP option.
+You can read the lessons on GitHub. When coding lessons are published, use **Code -> Download ZIP** on the repository's main page and extract the files, or clone the repository if you already use Git. GitHub's [download guide](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) shows the ZIP option.
 
 Each coding lesson will tell you which folder to enter and which command to run. The repository's main folder is the starting page; each coding lesson has its own Cargo project.
 
@@ -75,4 +75,4 @@ Copying the error text is useful even when you do not understand it yet.
 
 ## What comes next?
 
-The first concept lesson is being prepared. Return to the [lesson index](README.md#lessons) to see the published learning steps. You can follow them at your own pace.
+Read [Day 0: Why Rust?](days/day-000-why-rust/README.md) if you haven't already. Day 1 will be the first coding lesson with exercises. Check the [lesson index](README.md#lessons) for what is published.
