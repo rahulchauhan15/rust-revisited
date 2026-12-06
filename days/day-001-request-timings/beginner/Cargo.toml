@@ -1,0 +1,9 @@
+[package]
+name = "add_request_stages"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "add_request_stages"
+path = "add_request_stages.rs"

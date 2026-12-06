@@ -1,0 +1,9 @@
+[package]
+name = "compare_database_round_trips"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[[bin]]
+name = "compare_database_round_trips"
+path = "compare_database_round_trips.rs"

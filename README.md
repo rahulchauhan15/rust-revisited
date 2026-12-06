@@ -16,8 +16,7 @@ Before the first coding lesson, use [Getting started with Rust](START_HERE.md) t
 | --- | --- | --- |
 | Day 0 | [Why Rust?](days/day-000-why-rust/README.md) | Memory safety, ownership at a high level, and real reasons to use Rust |
 | Setup | [Getting started with Rust](START_HERE.md) | Install Rust and check that you can run a program |
-
-Day 1 is coming next. From Day 1 onward, lessons will include runnable code and practical exercises. I'll add each lesson here when it's ready, so you can follow at your own pace.
+| Day 1 | [How long did this request take?](days/day-001-request-timings/README.md) | Named values, arithmetic, output and a first compiler error |
 
 ## Questions and contributions
 
