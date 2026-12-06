@@ -1,9 +1,15 @@
 # Day 1: Named values and arithmetic
 
-Each program starts in `fn main()`. A `let` binding gives a whole number a name. Multiplication and subtraction do the seating arithmetic; `println!` prints each answer, and `{name}` inserts that value into the line.
+## Beginner: how many chairs are free?
 
-Choose one question about preparing a community hall:
+Open [count_free_seats.rs](beginner/count_free_seats.rs), then work through [the beginner exercises](beginner/EXERCISES.md). From the repository root, `cargo run` builds and runs this example. `cargo check` checks the code without running it.
 
-- **Beginner — How many chairs are free?** Start with [count_free_seats.rs](beginner/count_free_seats.rs) and [its exercises](beginner/EXERCISES.md). From the repository root, run `cargo run`.
-- **Intermediate — What should we order from the rental shop?** Open [calculate_table_rental_packs.rs](intermediate/calculate_table_rental_packs.rs) and [its exercises](intermediate/EXERCISES.md). From the repository root, run `cargo run --bin calculate_table_rental_packs`.
-- **Advanced — Can we accept this booking?** Open [check_group_seating.rs](advanced/check_group_seating.rs) and [its exercises](advanced/EXERCISES.md). From the repository root, run `cargo run --bin check_group_seating`.
+The exercises walk through `fn main()`, `let`, `i32`, `f64`, `bool`, type inference, `mut`, integer and decimal division, remainders, operator precedence, and `println!`.
+
+## Intermediate: what should we order from the rental shop?
+
+Open [calculate_table_rental_packs.rs](intermediate/calculate_table_rental_packs.rs) and [its exercises](intermediate/EXERCISES.md). From the repository root, run `cargo run --bin calculate_table_rental_packs`.
+
+## Advanced: can we accept this booking?
+
+Open [check_group_seating.rs](advanced/check_group_seating.rs) and [its exercises](advanced/EXERCISES.md). From the repository root, run `cargo run --bin check_group_seating`.

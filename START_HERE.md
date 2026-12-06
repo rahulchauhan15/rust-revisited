@@ -70,8 +70,13 @@ cargo run
 It prints:
 
 ```text
-Seats available: 48
+The hall has 48 seats.
 Chair balance (positive = free; negative = chairs short): 5
+Tables: 8; chairs per table: 6.
+Full groups of 6: 7; guests left over: 1.
+7 / 2 = 3; 7.0 / 2.0 = 3.5.
+2 + 3 * 4 = 14; (2 + 3) * 4 = 20.
+Rental cost per table: 12.5; hall open: true.
 ```
 
 The other Day 1 tracks and their commands are on the [lesson page](days/day-001-named-values-and-arithmetic/README.md).
