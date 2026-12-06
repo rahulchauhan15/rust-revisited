@@ -73,6 +73,6 @@ It is not a rule that every new API or existing service needs Rust. First unders
 
 That is the starting point for this series: **understand the problem first, then learn the language and the decisions behind the code.**
 
-Next is **Day 1**, where we will use Cargo, run a small Rust program, and start reading what the compiler tells us. Exercises and runnable examples begin there.
+Next: [Day 1: Named values and arithmetic](../../days/day-001-named-values-and-arithmetic/README.md), with three seating problems to work through.
 
 [Learning home](../../README.md) | [Setup guide](../../START_HERE.md) | [Discussions](https://github.com/rahulchauhan15/rust-revisited/discussions)

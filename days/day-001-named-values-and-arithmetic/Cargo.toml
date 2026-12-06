@@ -1,0 +1,18 @@
+[package]
+name = "day-001-named-values-and-arithmetic"
+version = "0.1.0"
+edition = "2021"
+default-run = "count_free_seats"
+publish = false
+
+[[bin]]
+name = "count_free_seats"
+path = "beginner/count_free_seats.rs"
+
+[[bin]]
+name = "calculate_table_rental_packs"
+path = "intermediate/calculate_table_rental_packs.rs"
+
+[[bin]]
+name = "check_group_seating"
+path = "advanced/check_group_seating.rs"

@@ -1,0 +1,4 @@
+[workspace]
+resolver = "3"
+members = ["days/day-001-named-values-and-arithmetic"]
+default-members = ["days/day-001-named-values-and-arithmetic"]

@@ -39,6 +39,8 @@ Along with Cargo's build messages, you should see:
 Hello, world!
 ```
 
+That output came from the separate `rust_first_run` practice project. Day 1 is in this repository and must be run from its root folder instead.
+
 The program is in `src/main.rs`. Its project settings are in `Cargo.toml`. You can read more in the [official introduction to Cargo](https://doc.rust-lang.org/book/ch01-03-hello-cargo.html).
 
 ## 3. Change the message
@@ -57,9 +59,22 @@ Can you name the file you changed and the command you used? That is enough for t
 
 ## 4. Get the lesson code
 
-You can read the lessons on GitHub. When coding lessons are published, use **Code -> Download ZIP** on the repository's main page and extract the files, or clone the repository if you already use Git. GitHub's [download guide](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) shows the ZIP option.
+You can read the lessons on GitHub. Use **Code -> Download ZIP** on the repository's main page and extract the files, or clone the repository if you already use Git. GitHub's [download guide](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives) shows the ZIP option.
 
-Each coding lesson will tell you which folder to enter and which command to run. The repository's main folder is the starting page; each coding lesson has its own Cargo project.
+After downloading or cloning the lesson code, open a terminal in the repository root: the folder containing `README.md` and the root `Cargo.toml`. Do not stay in `rust_first_run`. Run the beginner Day 1 example there:
+
+```bash
+cargo run
+```
+
+It prints:
+
+```text
+Seats available: 48
+Chair balance (positive = free; negative = chairs short): 5
+```
+
+The other Day 1 tracks and their commands are on the [lesson page](days/day-001-named-values-and-arithmetic/README.md).
 
 Keep your exercise attempts in a place you can find again. A downloaded ZIP is a snapshot, so you will need a fresh download to get later lessons.
 
@@ -75,4 +90,4 @@ Copying the error text is useful even when you do not understand it yet.
 
 ## What comes next?
 
-Read [Day 0: Why Rust?](days/day-000-why-rust/README.md) if you haven't already. Day 1 will be the first coding lesson with exercises. Check the [lesson index](README.md#lessons) for what is published.
+Read [Day 0: Why Rust?](days/day-000-why-rust/README.md) if you haven't already, then follow the [Day 1 lesson](days/day-001-named-values-and-arithmetic/README.md). The [lesson index](README.md#lessons) lists what is published.
