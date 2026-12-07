@@ -13,6 +13,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Setup | [Getting started with Rust](START_HERE.md) | Install Rust and check that you can run a program |
 | Day 0 | [Why Rust?](days/day-000-why-rust/README.md) | Memory safety, ownership at a high level, and real reasons to use Rust |
 | Day 1 | [Named values and arithmetic](days/day-001-named-values-and-arithmetic/README.md) | From the repository root, run `cargo run` and open the [beginner example](days/day-001-named-values-and-arithmetic/beginner/count_free_seats.rs); practise types, `mut`, division, and printing |
+| Day 2 | [Bindings and number types](days/day-002-bindings-and-number-types/README.md) | Bindings, integer and floating-point types, arithmetic, conversions, and overflow |
 
 ## Questions and contributions
 
