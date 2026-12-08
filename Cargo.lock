@@ -9,3 +9,7 @@ version = "0.1.0"
 [[package]]
 name = "day-002-bindings-and-number-types"
 version = "0.1.0"
+
+[[package]]
+name = "day-003-decisions-and-functions"
+version = "0.1.0"

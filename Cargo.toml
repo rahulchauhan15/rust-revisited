@@ -3,5 +3,6 @@ resolver = "3"
 members = [
     "days/day-001-named-values-and-arithmetic",
     "days/day-002-bindings-and-number-types",
+    "days/day-003-decisions-and-functions",
 ]
 default-members = ["days/day-001-named-values-and-arithmetic"]

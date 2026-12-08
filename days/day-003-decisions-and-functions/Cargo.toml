@@ -1,0 +1,18 @@
+[package]
+name = "day-003-decisions-and-functions"
+version = "0.1.0"
+edition = "2021"
+default-run = "beginner"
+publish = false
+
+[[bin]]
+name = "beginner"
+path = "beginner/main.rs"
+
+[[bin]]
+name = "intermediate"
+path = "intermediate/main.rs"
+
+[[bin]]
+name = "advanced"
+path = "advanced/main.rs"
