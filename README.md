@@ -15,6 +15,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 1 | [Named values and arithmetic](days/day-001-named-values-and-arithmetic/README.md) | From the repository root, run `cargo run` and open the [beginner example](days/day-001-named-values-and-arithmetic/beginner/count_free_seats.rs); practise types, `mut`, division, and printing |
 | Day 2 | [Bindings and number types](days/day-002-bindings-and-number-types/README.md) | Bindings, integer and floating-point types, arithmetic, conversions, and overflow |
 | Day 3 | [Decisions and functions](days/day-003-decisions-and-functions/README.md) | Comparisons, conditions, expressions, functions, return values, and request timing |
+| Day 4 | [Arrays and tuples](days/day-004-arrays-and-tuples/README.md) | Fixed-size collections, tuple values, indexing, safe access, and choosing a data structure |
 
 ## Questions and contributions
 
