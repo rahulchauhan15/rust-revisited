@@ -16,6 +16,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 2 | [Bindings and number types](days/day-002-bindings-and-number-types/README.md) | Bindings, integer and floating-point types, arithmetic, conversions, and overflow |
 | Day 3 | [Decisions and functions](days/day-003-decisions-and-functions/README.md) | Comparisons, conditions, expressions, functions, return values, and request timing |
 | Day 4 | [Arrays and tuples](days/day-004-arrays-and-tuples/README.md) | Fixed-size collections, tuple values, indexing, safe access, and choosing a data structure |
+| Day 5 | [Loops and ranges](days/day-005-loops-and-ranges/README.md) | Repeating work with `for`, `while`, and `loop`; reading ranges and handling boundaries |
 
 ## Questions and contributions
 

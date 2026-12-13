@@ -17,3 +17,7 @@ version = "0.1.0"
 [[package]]
 name = "day-004-arrays-and-tuples"
 version = "0.1.0"
+
+[[package]]
+name = "day-005-loops-and-ranges"
+version = "0.1.0"
