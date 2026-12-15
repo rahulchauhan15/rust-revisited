@@ -6,5 +6,6 @@ members = [
     "days/day-003-decisions-and-functions",
     "days/day-004-arrays-and-tuples",
     "days/day-005-loops-and-ranges",
+    "days/day-006-ownership-and-moves",
 ]
 default-members = ["days/day-001-named-values-and-arithmetic"]

@@ -21,3 +21,7 @@ version = "0.1.0"
 [[package]]
 name = "day-005-loops-and-ranges"
 version = "0.1.0"
+
+[[package]]
+name = "day-006-ownership-and-moves"
+version = "0.1.0"
