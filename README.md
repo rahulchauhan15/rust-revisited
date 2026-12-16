@@ -18,6 +18,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 4 | [Arrays and tuples](days/day-004-arrays-and-tuples/README.md) | Fixed-size collections, tuple values, indexing, safe access, and choosing a data structure |
 | Day 5 | [Loops and ranges](days/day-005-loops-and-ranges/README.md) | Repeating work with `for`, `while`, and `loop`; reading ranges and handling boundaries |
 | Day 6 | [Ownership and moves](days/day-006-ownership-and-moves/README.md) | Ownership rules, moving `String` values, function ownership, scope, and stack and heap storage |
+| Day 7 | [Copy, Clone and Drop](days/day-007-copy-clone-and-drop/README.md) | Copying simple values, explicitly cloning owned data, and cleaning up values when they leave scope |
 
 ## Questions and contributions
 
