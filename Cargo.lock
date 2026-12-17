@@ -29,3 +29,7 @@ version = "0.1.0"
 [[package]]
 name = "day-007-copy-clone-and-drop"
 version = "0.1.0"
+
+[[package]]
+name = "day-008-shared-references"
+version = "0.1.0"

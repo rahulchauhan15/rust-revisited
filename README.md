@@ -19,6 +19,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 5 | [Loops and ranges](days/day-005-loops-and-ranges/README.md) | Repeating work with `for`, `while`, and `loop`; reading ranges and handling boundaries |
 | Day 6 | [Ownership and moves](days/day-006-ownership-and-moves/README.md) | Ownership rules, moving `String` values, function ownership, scope, and stack and heap storage |
 | Day 7 | [Copy, Clone and Drop](days/day-007-copy-clone-and-drop/README.md) | Copying simple values, explicitly cloning owned data, and cleaning up values when they leave scope |
+| Day 8 | [Shared References and Borrowing](days/day-008-shared-references/README.md) | Borrowing values with shared references, passing references to functions, and understanding when borrows end |
 
 ## Questions and contributions
 

@@ -8,5 +8,6 @@ members = [
     "days/day-005-loops-and-ranges",
     "days/day-006-ownership-and-moves",
     "days/day-007-copy-clone-and-drop",
+    "days/day-008-shared-references",
 ]
 default-members = ["days/day-001-named-values-and-arithmetic"]
