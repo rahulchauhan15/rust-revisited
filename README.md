@@ -20,6 +20,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 6 | [Ownership and moves](days/day-006-ownership-and-moves/README.md) | Ownership rules, moving `String` values, function ownership, scope, and stack and heap storage |
 | Day 7 | [Copy, Clone and Drop](days/day-007-copy-clone-and-drop/README.md) | Copying simple values, explicitly cloning owned data, and cleaning up values when they leave scope |
 | Day 8 | [Shared References and Borrowing](days/day-008-shared-references/README.md) | Borrowing values with shared references, passing references to functions, and understanding when borrows end |
+| Day 9 | [Mutable References and Reborrowing](days/day-009-mutable-references/README.md) | Updating borrowed values, avoiding conflicting borrows, and reusing mutable references in function calls |
 
 ## Questions and contributions
 

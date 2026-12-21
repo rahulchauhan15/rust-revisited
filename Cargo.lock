@@ -33,3 +33,7 @@ version = "0.1.0"
 [[package]]
 name = "day-008-shared-references"
 version = "0.1.0"
+
+[[package]]
+name = "day-009-mutable-references"
+version = "0.1.0"
