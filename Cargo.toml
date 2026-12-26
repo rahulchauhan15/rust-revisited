@@ -11,5 +11,6 @@ members = [
     "days/day-008-shared-references",
     "days/day-009-mutable-references",
     "days/day-010-slices",
+    "days/day-011-owned-and-borrowed-strings",
 ]
 default-members = ["days/day-001-named-values-and-arithmetic"]
