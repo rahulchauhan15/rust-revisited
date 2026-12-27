@@ -11,12 +11,14 @@ fn response_status(response_time_ms: u32) -> &'static str {
 }
 
 fn main() {
-    let exactly_at_limit = 200 == 200;
+    let measured_ms = 200;
+    let limit_ms = 200;
+    let exactly_at_limit = measured_ms == limit_ms;
     let is_different = 199 != 200;
     let is_faster = 199 < 200;
     let is_slower = 201 > 200;
-    let at_or_below_limit = 200 <= 200;
-    let at_or_above_limit = 200 >= 200;
+    let at_or_below_limit = measured_ms <= limit_ms;
+    let at_or_above_limit = measured_ms >= limit_ms;
     println!("{exactly_at_limit}, {is_different}, {is_faster}, {is_slower}");
     println!("{at_or_below_limit}, {at_or_above_limit}");
 
