@@ -45,3 +45,7 @@ version = "0.1.0"
 [[package]]
 name = "day-011-owned-and-borrowed-strings"
 version = "0.1.0"
+
+[[package]]
+name = "day-012-structs"
+version = "0.1.0"

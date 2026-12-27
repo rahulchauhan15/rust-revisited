@@ -23,6 +23,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 9 | [Mutable References and Reborrowing](days/day-009-mutable-references/README.md) | Updating borrowed values, avoiding conflicting borrows, and reusing mutable references in function calls |
 | Day 10 | [String Slices and Array Slices](days/day-010-slices/README.md) | Borrowing ranges, passing slices to functions, checking UTF-8 boundaries and splitting mutable slices |
 | Day 11 | [Owned and Borrowed Strings](days/day-011-owned-and-borrowed-strings/README.md) | Choosing `String` or `&str`, understanding capacity and borrowing text in functions |
+| Day 12 | [Structs](days/day-012-structs/README.md) | Modelling tasks with named fields, borrowing and updating tasks, and understanding partial moves |
 
 ## Questions and contributions
 
