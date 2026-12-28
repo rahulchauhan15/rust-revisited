@@ -13,5 +13,6 @@ members = [
     "days/day-010-slices",
     "days/day-011-owned-and-borrowed-strings",
     "days/day-012-structs",
+    "days/day-013-methods-and-constructors",
 ]
 default-members = ["days/day-001-named-values-and-arithmetic"]
