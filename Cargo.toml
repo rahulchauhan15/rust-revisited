@@ -14,5 +14,6 @@ members = [
     "days/day-011-owned-and-borrowed-strings",
     "days/day-012-structs",
     "days/day-013-methods-and-constructors",
+    "days/day-014-enums-and-pattern-matching",
 ]
 default-members = ["days/day-001-named-values-and-arithmetic"]
