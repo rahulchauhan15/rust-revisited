@@ -26,6 +26,7 @@ New to Rust? Start with [setup](START_HERE.md), read [Day 0: Why Rust?](days/day
 | Day 12 | [Structs](days/day-012-structs/README.md) | Modelling tasks with named fields, borrowing and updating tasks, and understanding partial moves |
 | Day 13 | [Methods and Constructors](days/day-013-methods-and-constructors/README.md) | Creating a food delivery order with `new` and choosing between `&self`, `&mut self` and `self` |
 | Day 14 | [Enums and Pattern Matching](days/day-014-enums-and-pattern-matching/README.md) | Tracking pizza orders with `match`, `if let` and `while let` |
+| Day 15 | [Option and Result](days/day-015-option-and-result/README.md) | Looking up pizza orders, validating quantities and handling invalid IDs |
 
 ## Questions and contributions
 
