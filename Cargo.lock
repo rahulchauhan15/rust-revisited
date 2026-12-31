@@ -61,3 +61,7 @@ version = "0.1.0"
 [[package]]
 name = "day-015-option-and-result"
 version = "0.1.0"
+
+[[package]]
+name = "day-016-error-propagation"
+version = "0.1.0"

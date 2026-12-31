@@ -1,0 +1,16 @@
+[package]
+name = "day-016-error-propagation"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "beginner"
+path = "beginner/main.rs"
+
+[[bin]]
+name = "intermediate"
+path = "intermediate/main.rs"
+
+[[bin]]
+name = "advanced"
+path = "advanced/main.rs"
